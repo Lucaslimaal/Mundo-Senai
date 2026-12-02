@@ -2,6 +2,7 @@
 # Mundo Senai
 
 Entrega do meu portfólio — Técnico em Informática para a Internet.
+<img width="1080" height="530" alt="WhatsApp Image 2026-11-30 at 10 20 09" src="https://github.com/user-attachments/assets/dee96901-ae55-48e6-90bc-7bc1f672b37b" />
 
 ## O que eu fiz
 
